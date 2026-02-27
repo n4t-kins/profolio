@@ -1,0 +1,400 @@
+.tituloprojeto{
+    background-color: rgb(239, 239, 141)
+}
+
+.descricao{
+    background-color: white;
+}
+
+body{
+    margin: 0;
+}
+
+body h2{
+    font-family: "Barriecito", system-ui;
+            font-weight: 400;
+            font-style: normal;
+}
+
+body p{
+ font-family: "Poiret One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 18pt;
+
+}
+/* Container da Barra */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html{
+            scroll-behavior: smooth;
+        }
+ 
+        /* Container da Barra */
+        .navbar {
+            background-color: #ebd0f6; /* Cor lilás aproximada da imagem */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 40px;
+            height: 85px;
+        }
+ 
+        /* Espaço do Logo (Box com X na imagem) */
+        .logo {
+            width: 120px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+ 
+        /* Barra de Busca */
+        .search-container {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            margin: 0 20px;
+        }
+ 
+        .search-bar {
+            width: 100%;
+            max-width: 300px;
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            background: white url('https://cdn-icons-png.flaticon.com/512/622/622669.png') no-repeat 95% center;
+            background-size: 15px;
+            
+        }
+ 
+        /* Links de Navegação */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            gap: 20px;
+        }
+ 
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-family: "Lexend", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 12pt;
+        }
+ 
+        /* Destaque para o link ativo (SOBRE na imagem) */
+        .nav-links a.active {
+            padding-bottom: 2px;
+        }
+
+        .nav-linksbtns {
+            display: flex;
+            gap: 20px;
+        }
+
+
+         .nav-linksbtns a:hover {
+            border-bottom: 2px solid #333;
+            padding-bottom: 2px;
+             
+        }
+ 
+        /* Botão de Login */
+        .login-btn {
+            background-color: #f3e5ab; /* Cor amarelada/creme */
+            padding: 8px 25px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+ 
+        .login-btn:hover {
+            background-color: #e6d592;
+            border-bottom: 0px;
+
+        }
+        
+        .descricao{
+            background-color: white;
+        }
+
+         .rodape-principal {
+            /* Fundo lilás conforme o print */
+            background-color: #BCA0CC; 
+            padding: 60px 20px;
+            text-align: center;
+            font-family: "Lexend", sans-serif;
+            /* Linha preta fina na base se desejar fechar o layout */
+            border-top: 1px solid rgba(0,0,0,0.1); 
+        }
+
+        .rodape-texto {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #000;
+            margin: 0;
+            text-transform: none;
+        }
+
+        @media (max-width: 600px) {
+            .titulo-sessao { font-size: 1.8rem; text-align: center; }
+        }
+
+
+         /* Ajuste para telas pequenas */
+        @media (max-width: 480px) {
+            .rodape-texto {
+                font-size: 0.9rem;
+            }
+        }
+        .manifesto-section {
+            background-color: #f2e4b3; /* Cor de fundo aproximada */
+            color: #000000;
+            padding: 100px 20px;
+            text-align: center;
+            font-family: 'Arial', sans-serif; /* Substitua pela fonte desejada */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 400px;
+        }
+
+        .manifesto-section h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 40px;
+            letter-spacing: -1px;
+            font-family: "Barriecito", system-ui;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .manifesto-section p {
+            max-width: 850px;
+            font-size: 1.15rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            .manifesto-section h2 { font-size: 2rem; }
+            .manifesto-section p { font-size: 1rem; }
+        }
+        .publish-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 10%;
+            background-color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            gap: 60px; /* Espaço entre a imagem e o texto */
+        }
+
+        .publish-image {
+            flex: 1;
+            max-width: 550px;
+        }
+
+        .publish-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .publish-content {
+            flex: 1;
+            text-align: right; /* Alinhamento à direita conforme o print */
+            max-width: 500px;
+        }
+
+        .publish-content h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 30px;
+            color: #000;
+        }
+
+        .publish-content p {
+            font-size: 1.1rem;
+            line-height: 1.4;
+            color: #333;
+            margin: 0;
+        }
+
+        /* Responsividade para celulares */
+        @media (max-width: 900px) {
+            .publish-section {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 20px;
+            }
+            .publish-content {
+                text-align: center;
+            }
+        }
+        .team-section {
+            background-color: #f2e4b3; /* */
+            padding: 50px 5%; /* Reduzido de 80px para 50px */
+            text-align: center;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .team-section h2 {
+            font-size: 2.2rem; /* Reduzido de 2.5rem */
+            font-weight: 800; /* */
+            margin-bottom: 40px; /* Reduzido de 60px */
+            color: #000;
+        }
+
+        .team-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px; /* Reduzido de 50px */
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .member-card {
+            display: flex;
+            align-items: flex-start; /* Alinha ao topo para economizar espaço vertical */
+            text-align: left;
+            flex: 1;
+            min-width: 380px; /* Reduzido de 450px */
+            gap: 15px;
+            background: rgba(255, 255, 255, 0.2); /* Leve destaque opcional */
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .member-photo {
+            width: 120px; /* Reduzido de 180px */
+            height: 120px; /* Reduzido de 180px */
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .member-info h3 {
+            font-size: 1.3rem; /* Reduzido de 1.5rem */
+            font-weight: 800; /* */
+            margin: 0 0 8px 0;
+        }
+
+        .member-info p {
+            font-size: 0.85rem; /* Reduzido de 0.95rem */
+            line-height: 1.4;
+            color: #1a1a1a;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .member-card {
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+                min-width: 100%;
+            }
+        }
+        /* Estilos Gerais */
+        body { margin: 0; font-family: 'Arial', sans-serif; }
+        h2, h3 { font-weight: 800; color: #000; margin-top: 0; }
+        p { color: #1a1a1a; line-height: 1.4; }
+
+        /* SEÇÃO: QUEM PODE PUBLICAR */
+        .info-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 10%;
+            background-color: #fff;
+            gap: 50px;
+        }
+        .info-img { flex: 1; max-width: 500px; }
+        .info-img img { width: 100%; height: auto; border-radius: 4px; }
+        .info-text { flex: 1; text-align: right; max-width: 450px; }
+        .info-text h2 { font-size: 2.2rem; margin-bottom: 20px; }
+
+        /* SEÇÃO: IDEALIZADORAS (VERSÃO COMPACTA) */
+        .team-section {
+            background-color: #f2e4b3;
+            padding: 50px 5%;
+            text-align: center;
+        }
+        .team-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            max-width: 1000px;
+            margin: 40px auto 0;
+        }
+        .member-card {
+            display: flex;
+            align-items: flex-start;
+            text-align: left;
+            flex: 1;
+            min-width: 320px;
+            gap: 15px;
+        }
+        .member-photo {
+            width: 100px;
+            height: 100px;
+            background-color: #e0e0e0; /* Placeholder para a ilustração */
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        .member-info h3 { font-size: 1.2rem; margin-bottom: 8px; }
+        .member-info p { font-size: 0.85rem; margin: 0; }
+
+        /* RODAPÉ */
+        footer {
+            background-color: #a27db8; /* Roxo do print */
+            color: #4b2c5e; /* Texto roxo escuro */
+            text-align: center;
+            padding: 40px 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 850px) {
+            .info-section { flex-direction: column; text-align: center; }
+            .info-text { text-align: center; }
+            .member-card { flex-direction: column; align-items: center; text-align: center; }
+        }
+       .card-idealizadora {
+  display: flex;         /* Coloca os itens lado a lado */
+  align-items: center;   /* Alinha a foto verticalmente ao centro do texto */
+  gap: 20px;            /* Cria o espaço entre a foto e o texto */
+  padding: 20px;
+  background-color: #f0ead2; /* Cor de fundo do card, se necessário */
+  border-radius: 15px;
+}
+
+.foto-perfil {
+  width: 100px;          /* Defina o tamanho da foto */
+  height: 100px;
+  border-radius: 100%;    /* Deixa a foto redonda */
+  object-fit: cover;     /* Não deixa a imagem esticar */
+  flex-shrink: 0;        /* Garante que a foto não diminua se o texto for longo */
+}
+
+.conteudo-texto {
+  text-align: left;      /* Garante que o texto fique alinhado à esquerda */
+}
+
+    

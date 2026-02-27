@@ -1,0 +1,204 @@
+body{
+    margin: 0;
+}
+
+
+.tituloprojeto{
+    background-color: rgb(239, 239, 141);
+    height: 250px;
+    padding: 5%;
+}
+
+.descricao{
+    background-color: white;
+    height: 250px;
+    padding: 5%;
+    margin: 0;
+}
+
+/* Container da Barra */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        html{
+            scroll-behavior: smooth;
+        }
+ 
+        /* Container da Barra */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        html{
+            scroll-behavior: smooth;
+        }
+ 
+        /* Container da Barra */
+        .navbar {
+            background-color: #ebd0f6; /* Cor lilás aproximada da imagem */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 40px;
+            height: 85px;
+        }
+ 
+        /* Espaço do Logo (Box com X na imagem) */
+        .logo {
+            width: 120px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+ 
+        /* Barra de Busca */
+        .search-container {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            margin: 0 20px;
+        }
+ 
+        .search-bar {
+            width: 100%;
+            max-width: 300px;
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            background: white url('https://cdn-icons-png.flaticon.com/512/622/622669.png') no-repeat 95% center;
+            background-size: 15px;
+            
+        }
+ 
+        /* Links de Navegação */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            gap: 20px;
+        }
+ 
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-family: "Lexend", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 12pt;
+        }
+ 
+        /* Destaque para o link ativo (SOBRE na imagem) */
+        .nav-links a.active {
+            padding-bottom: 2px;
+        }
+
+        .nav-linksbtns {
+            display: flex;
+            gap: 20px;
+        }
+
+
+         .nav-linksbtns a:hover {
+            border-bottom: 2px solid #333;
+            padding-bottom: 2px;
+             
+        }
+ 
+        /* Botão de Login */
+        .login-btn {
+            background-color: #f3e5ab; /* Cor amarelada/creme */
+            padding: 8px 25px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+ 
+        .login-btn:hover {
+            background-color: #e6d592;
+            border-bottom: 0px;
+
+        }
+        
+
+        .descricao{
+            background-color: white;
+        }
+       
+        body h2{
+            text-transform: uppercase;
+            font-family: "Barriecito", system-ui;
+            font-weight: 400;
+            font-style: normal;
+
+        }
+
+        body p{
+            font-family: "Poiret One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 18pt;
+        }
+
+        
+        /* Carrossel*/
+        
+    .carousel {
+    max-width: 800px;
+    margin: auto;
+    transform: translateY(100px);
+
+    }
+
+    .carousel-item {
+    height: 400px;
+}
+
+    .carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+ @media (max-width: px) {
+            .rodape-principal {
+                font-size: 0.9rem;
+            }
+        }
+
+.rodape-principal {
+            /* Fundo lilás conforme o print */
+            background-color: #BCA0CC; 
+            padding: 60px 0px;
+            text-align: center;
+            transform: translateY(350px);
+            width: 100%;
+            
+                }
+
+        .rodape-texto {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #000;
+            margin: 0;
+            text-transform: none;
+            
+        }
+
+        /* Ajuste para telas pequenas */
+        @media (max-width: 480px) {
+            .rodape-texto {
+                font-size: 0.9rem;
+            }
+        }
